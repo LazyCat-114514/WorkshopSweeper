@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <AssemblyName>WorkshopSweeper</AssemblyName>
+    <RootNamespace>WorkshopSweeper.App</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <Version>1.0.2</Version>
+    <FileVersion>1.0.2.0</FileVersion>
+    <AssemblyVersion>1.0.2.0</AssemblyVersion>
+    <Product>工坊清道夫 Workshop Sweeper</Product>
+    <AssemblyTitle>工坊清道夫 — Steam 工坊残留清理</AssemblyTitle>
+    <Description>检测 Steam 创意工坊目录中未订阅的残留 Mod，可打开文件夹或一键移入回收站。</Description>
+    <Company>Workshop Sweeper</Company>
+    <Copyright>Copyright © 2026 Workshop Sweeper</Copyright>
+    <NeutralLanguage>zh-CN</NeutralLanguage>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WorkshopSweeper.Core\WorkshopSweeper.Core.csproj" />
+    <ProjectReference Include="..\WorkshopSweeper.FolderPicker\WorkshopSweeper.FolderPicker.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\logo.png" />
+    <Resource Include="Assets\app.ico" />
+  </ItemGroup>
+
+</Project>

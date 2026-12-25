@@ -1,0 +1,9 @@
+# Normalize line endings stored in the repo; check out with platform-native endings.
+* text=auto
+
+# Treat bundled assets as binary so they are never re-encoded.
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.zip binary

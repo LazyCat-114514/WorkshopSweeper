@@ -1,0 +1,82 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Surfaces -->
+    <SolidColorBrush x:Key="Brush.BgMain" Color="#F3F5F1" />
+    <SolidColorBrush x:Key="Brush.Card" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.CardBorder" Color="#E2E8E1" />
+    <SolidColorBrush x:Key="Brush.Hairline" Color="#EDF1EC" />
+    <SolidColorBrush x:Key="Brush.RowHover" Color="#F6FAF7" />
+    <SolidColorBrush x:Key="Brush.TableHead" Color="#FAFBF9" />
+    <SolidColorBrush x:Key="Brush.SearchBg" Color="#FFFFFF" />
+
+    <!-- Text -->
+    <SolidColorBrush x:Key="Brush.TextPrimary" Color="#15261F" />
+    <SolidColorBrush x:Key="Brush.TextSecondary" Color="#62736C" />
+    <SolidColorBrush x:Key="Brush.TextMuted" Color="#89978F" />
+    <SolidColorBrush x:Key="Brush.TextFaint" Color="#A8B3AD" />
+    <SolidColorBrush x:Key="Brush.TextOnAccent" Color="#FFFFFF" />
+
+    <!-- Sidebar -->
+    <LinearGradientBrush x:Key="Brush.Sidebar" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#163229" Offset="0" />
+        <GradientStop Color="#0D211B" Offset="0.48" />
+        <GradientStop Color="#0A1915" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="Brush.SidebarText" Color="#F0F8F4" />
+    <SolidColorBrush x:Key="Brush.SidebarMuted" Color="#B7CEC4" />
+    <SolidColorBrush x:Key="Brush.SidebarDim" Color="#88A69A" />
+    <SolidColorBrush x:Key="Brush.SidebarFaint" Color="#5F8073" />
+    <SolidColorBrush x:Key="Brush.SidebarSelected" Color="#264C3F" />
+    <SolidColorBrush x:Key="Brush.SidebarHover" Color="#14FFFFFF" />
+    <SolidColorBrush x:Key="Brush.SidebarCard" Color="#0EFFFFFF" />
+    <SolidColorBrush x:Key="Brush.SidebarCardBorder" Color="#19FFFFFF" />
+    <SolidColorBrush x:Key="Brush.MintBright" Color="#8DE6C2" />
+    <SolidColorBrush x:Key="Brush.MintSoft" Color="#E3F7EE" />
+
+    <!-- Accent -->
+    <SolidColorBrush x:Key="Brush.Accent" Color="#178B67" />
+    <SolidColorBrush x:Key="Brush.AccentHover" Color="#117659" />
+    <SolidColorBrush x:Key="Brush.AccentPressed" Color="#0D634A" />
+    <SolidColorBrush x:Key="Brush.AccentSoft" Color="#E5F6EE" />
+    <SolidColorBrush x:Key="Brush.AccentBorder" Color="#BFE4D4" />
+    <SolidColorBrush x:Key="Brush.AccentText" Color="#0E7659" />
+
+    <!-- Destructive -->
+    <SolidColorBrush x:Key="Brush.Danger" Color="#D95247" />
+    <SolidColorBrush x:Key="Brush.DangerHover" Color="#C8453B" />
+    <SolidColorBrush x:Key="Brush.DangerPressed" Color="#B43B32" />
+    <SolidColorBrush x:Key="Brush.DangerSoft" Color="#FDECE9" />
+    <SolidColorBrush x:Key="Brush.DangerBorder" Color="#F4C9C3" />
+    <SolidColorBrush x:Key="Brush.DangerText" Color="#C4473D" />
+
+    <!-- Warning -->
+    <SolidColorBrush x:Key="Brush.Warning" Color="#AE7419" />
+    <SolidColorBrush x:Key="Brush.WarningSoft" Color="#FFF5E3" />
+    <SolidColorBrush x:Key="Brush.WarningBorder" Color="#F1DAB0" />
+    <SolidColorBrush x:Key="Brush.WarningIcon" Color="#C48523" />
+
+    <!-- Stat accents -->
+    <SolidColorBrush x:Key="Brush.StatMintBg" Color="#E4F7EE" />
+    <SolidColorBrush x:Key="Brush.StatMintIcon" Color="#168B67" />
+    <SolidColorBrush x:Key="Brush.StatAmberBg" Color="#FFF3DD" />
+    <SolidColorBrush x:Key="Brush.StatAmberIcon" Color="#BF7A1C" />
+    <SolidColorBrush x:Key="Brush.StatBlueBg" Color="#E9F1FC" />
+    <SolidColorBrush x:Key="Brush.StatBlueIcon" Color="#3D78C2" />
+
+    <!-- Controls -->
+    <SolidColorBrush x:Key="Brush.ControlBorder" Color="#DCE5DE" />
+    <SolidColorBrush x:Key="Brush.ControlBorderHover" Color="#B5CEC0" />
+    <SolidColorBrush x:Key="Brush.CheckBorder" Color="#C3D0C8" />
+    <SolidColorBrush x:Key="Brush.CheckHover" Color="#7FA997" />
+    <SolidColorBrush x:Key="Brush.IconMuted" Color="#7D8D85" />
+    <SolidColorBrush x:Key="Brush.Icon" Color="#42574D" />
+
+    <!-- Overlays -->
+    <SolidColorBrush x:Key="Brush.Backdrop" Color="#99101F1A" />
+    <SolidColorBrush x:Key="Brush.ToastSuccess" Color="#143C2F" />
+    <SolidColorBrush x:Key="Brush.ToastError" Color="#44201C" />
+    <SolidColorBrush x:Key="Brush.ToastSuccessIcon" Color="#2DB98A" />
+    <SolidColorBrush x:Key="Brush.ToastErrorIcon" Color="#E36A5E" />
+
+</ResourceDictionary>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>WorkshopSweeper.IntegrationProbe</AssemblyName>
+    <RootNamespace>WorkshopSweeper.IntegrationProbe</RootNamespace>
+    <RollForward>LatestMajor</RollForward>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\WorkshopSweeper.Core\WorkshopSweeper.Core.csproj" />
+    <!-- Compile the exact shell-facing services from the app without pulling in WPF. -->
+    <Compile Include="..\..\src\WorkshopSweeper.App\Services\RecycleBinService.cs" Link="Services\RecycleBinService.cs" />
+    <Compile Include="..\..\src\WorkshopSweeper.App\Services\ShellService.cs" Link="Services\ShellService.cs" />
+  </ItemGroup>
+
+</Project>
